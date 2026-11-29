@@ -1,7 +1,7 @@
 /* Ohm Shree Corporation
    Concept: "the gin house". A working double roller gin is the hero,
    the catalogue is a shelf of kraft parts tags, and contact is a turmeric
-   order slip. Palette: gin-house teal, raw cotton, kraft tag, turmeric. */
+   order slip. Palette: navy, raw cotton, kraft tag, turmeric. */
 
 @font-face {
   font-family: "Bricolage";
@@ -14,11 +14,11 @@
 :root {
   --cotton: #f7f8f5;
   --white: #ffffff;
-  --teal: #0e4d57;
-  --teal-deep: #0a3940;
-  --teal-2: #15646f;
-  --teal-3: #2a8593;
-  --mint: #bfe3da;
+  --teal: #14284a;
+  --teal-deep: #0c1a33;
+  --teal-2: #1f3d6b;
+  --teal-3: #3d649c;
+  --mint: #c9d6ea;
   --turmeric: #f2b233;
   --turmeric-deep: #d9971a;
   --kraft: #e3cf9e;
@@ -92,11 +92,11 @@ p { margin: 0 0 1em; max-width: 62ch; }
 /* ---------- Header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(14, 77, 87, 0.9);
+  background: rgba(20, 40, 74, 0.92);
   -webkit-backdrop-filter: blur(14px) saturate(1.3);
   backdrop-filter: blur(14px) saturate(1.3);
   color: var(--cotton);
-  border-bottom: 1px solid rgba(191, 227, 218, 0.18);
+  border-bottom: 1px solid rgba(201, 214, 234, 0.18);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.25rem; }
 .brand {
@@ -134,14 +134,14 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .hero-facts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 2.25rem 0 0; padding: 0; list-style: none; }
 .hero-facts li {
-  border: 1px solid rgba(191, 227, 218, 0.35);
+  border: 1px solid rgba(201, 214, 234, 0.35);
   border-radius: 999px; padding: 0.35rem 0.9rem; font-size: 0.92rem; color: var(--cotton);
 }
 @media (max-width: 980px) { .hero-grid { grid-template-columns: 1fr; } }
 
 .machine {
   background: radial-gradient(120% 90% at 50% 35%, var(--teal-2) 0%, var(--teal-deep) 100%);
-  border: 1px solid rgba(191, 227, 218, 0.2);
+  border: 1px solid rgba(201, 214, 234, 0.2);
   border-radius: 28px;
   padding: clamp(0.75rem, 2vw, 1.25rem);
 }
@@ -151,19 +151,19 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .gin { width: 100%; height: auto; display: block; }
 
 /* SVG parts */
-.gin .frame { fill: rgba(191, 227, 218, 0.06); stroke: rgba(191, 227, 218, 0.28); stroke-width: 2; }
+.gin .frame { fill: rgba(201, 214, 234, 0.06); stroke: rgba(201, 214, 234, 0.28); stroke-width: 2; }
 .gin .hopper { fill: rgba(227, 207, 158, 0.16); stroke: var(--kraft); stroke-width: 2.5; stroke-linejoin: round; }
-.gin .roller-body { fill: #d9e4e1; stroke: #f7f8f5; stroke-width: 3; }
-.gin .groove { stroke: #9eb6b2; stroke-width: 3; stroke-linecap: round; fill: none; }
+.gin .roller-body { fill: #e3e8ef; stroke: #f7f8f5; stroke-width: 3; }
+.gin .groove { stroke: #a9b7cb; stroke-width: 3; stroke-linecap: round; fill: none; }
 .gin .hub { fill: var(--kraft); stroke: var(--kraft-dark); stroke-width: 2; }
 .gin .shaft { fill: var(--teal-deep); }
-.gin .knife { fill: #8fa3a6; stroke: #e9efed; stroke-width: 1.5; }
-.gin .beater { fill: #b9c8c9; stroke: #f7f8f5; stroke-width: 1.5; }
+.gin .knife { fill: #9aa8bb; stroke: #eef1f6; stroke-width: 1.5; }
+.gin .beater { fill: #c3ccd9; stroke: #f7f8f5; stroke-width: 1.5; }
 .gin .arm { stroke: var(--teal-3); stroke-width: 10; stroke-linecap: round; fill: none; }
 .gin .rod { stroke: var(--mint); stroke-width: 7; stroke-linecap: round; }
 .gin .jali { stroke: var(--kraft); stroke-width: 8; stroke-dasharray: 9 6; }
 .gin .gear-teeth { fill: none; stroke: var(--teal-3); stroke-width: 12; stroke-dasharray: 7 5; }
-.gin .gear-disc { fill: var(--teal-3); stroke: #7fb7bf; stroke-width: 2; }
+.gin .gear-disc { fill: var(--teal-3); stroke: #8aa6cf; stroke-width: 2; }
 .gin .gear-spoke { stroke: var(--teal-deep); stroke-width: 6; stroke-linecap: round; }
 .gin .ecc-disc { fill: var(--kraft); stroke: var(--kraft-dark); stroke-width: 2; }
 .gin .pin { fill: var(--teal-deep); stroke: var(--mint); stroke-width: 2; }
@@ -171,7 +171,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .gin .lint.thin { stroke-width: 3; opacity: 0.6; animation-duration: 2.1s; }
 .gin .seed { fill: #3a2c22; }
 .gin .puff circle { fill: #ffffff; }
-.gin .floor { stroke: rgba(191, 227, 218, 0.3); stroke-width: 2; stroke-dasharray: 2 8; stroke-linecap: round; }
+.gin .floor { stroke: rgba(201, 214, 234, 0.3); stroke-width: 2; stroke-dasharray: 2 8; stroke-linecap: round; }
 .gin .tag-label { fill: var(--mint); font-family: var(--font); font-size: 13px; font-weight: 500; }
 
 @keyframes lint { to { stroke-dashoffset: -48; } }
@@ -219,7 +219,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .hot-list { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.85rem 0 0; padding: 0; list-style: none; }
 .hot-list button {
   background: transparent; color: var(--mint);
-  border: 1px solid rgba(191, 227, 218, 0.35); border-radius: 999px;
+  border: 1px solid rgba(201, 214, 234, 0.35); border-radius: 999px;
   padding: 0.35rem 0.8rem; font-size: 0.88rem; cursor: pointer;
 }
 .hot-list button:hover { border-color: var(--mint); color: #fff; }
@@ -290,7 +290,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .also-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 5vw, 4rem); }
 .also-list li {
   display: flex; align-items: baseline; gap: 0.9rem;
-  padding: 1.1rem 0; border-top: 1px solid rgba(191, 227, 218, 0.2);
+  padding: 1.1rem 0; border-top: 1px solid rgba(201, 214, 234, 0.2);
   font-size: clamp(1.25rem, 2.3vw, 1.75rem); font-weight: 650; font-stretch: 85%; line-height: 1.2;
   font-variation-settings: "opsz" 40;
 }
