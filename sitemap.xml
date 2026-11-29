@@ -1,22 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://ohmshreecor.co.in/</loc>
-  <lastmod>2019-12-29T07:39:48+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://ohmshreecor.co.in/index.html</loc>
-  <lastmod>2019-12-29T07:39:48+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ohmshreecor.co.in/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/hero/ginning-spare-parts-stock-1280.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/chrome-composite-leather-washer-roller.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/roller-end-washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/hub-roller-flange-beater-bearing-housing.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/fixed-knife-moving-knife-back-knife-jali.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/double-roller-gin-gear-set.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/ginning-machine-eccentric-shaft.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/connecting-rod-beater-arm.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/ginning-machine-clutch.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/gin-head-pin-gear-pin.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/ginning-machine-ball-bearings.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/cotton-bale-tie-wire.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/pet-strap-cotton-bale.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/cotton-bale-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/centrifugal-blower-ginning.webp</image:loc></image:image>
+    <image:image><image:loc>https://ohmshreecor.co.in/assets/img/parts/sandwich-belt-ginning.webp</image:loc></image:image>
+  </url>
 </urlset>

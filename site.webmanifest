@@ -1,0 +1,13 @@
+{
+  "name": "Ohm Shree Corporation",
+  "short_name": "Ohm Shree",
+  "description": "Cotton ginning machine spare parts since 1967",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#edf0eb",
+  "theme_color": "#1e5a82",
+  "icons": [
+    { "src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
