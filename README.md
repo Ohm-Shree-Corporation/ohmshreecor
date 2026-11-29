@@ -1,6 +1,6 @@
 # ohmshreecor.co.in
 
-Website for Ohm Shree Corporation, Nadiad: spare parts for Bajaj and Jadhao double roller cotton ginning machines, since 1967.
+Website for Ohm Shree Corporation, Nadiad: spare parts for Bajaj, Jadhao and National double roller cotton ginning machines, since 1967.
 
 Plain static site for GitHub Pages (custom domain in `CNAME`). No build step, no jQuery or Bootstrap.
 
