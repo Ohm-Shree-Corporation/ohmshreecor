@@ -388,8 +388,3 @@ p { margin: 0 0 1em; max-width: 62ch; }
   .hero, .also, .contact { background: none; color: #000; }
 }
 
-/* "Everything around the gin": each item opens a WhatsApp enquiry for that part */
-.also-list a { color: inherit; text-decoration: none; flex: 1; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-.also-list a::after { content: "Get price"; flex: none; font-size: 0.95rem; font-weight: 600; font-stretch: 100%; color: var(--turmeric); font-variation-settings: "opsz" 14; }
-.also-list a:hover { color: var(--turmeric); }
-.also-list a:hover::after { text-decoration: underline; }
